@@ -7,7 +7,7 @@ import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.model.Dilation;
 import net.minecraft.client.render.entity.EntityRendererFactory;
-import net.minecraft.client.render.entity.MobRenderer;
+import net.minecraft.client.render.entity.LivingEntityRenderer;
 import net.minecraft.client.render.entity.model.EntityModelLayer;
 import net.minecraft.client.render.entity.model.PlayerEntityModel;
 import net.minecraft.client.util.math.MatrixStack;
@@ -31,7 +31,7 @@ public class TerroresNoturnosClient implements ClientModInitializer {
         EntityRendererRegistry.register(TerroresNoturnos.SUSSURRADOR, ctx -> new HorrorRenderer(ctx, "sussurador", 0.92F, 1.12F));
     }
 
-    public static class HorrorRenderer extends MobRenderer<HorrorMob, PlayerEntityModel<HorrorMob>> {
+    public static class HorrorRenderer extends LivingEntityRenderer<HorrorMob, PlayerEntityModel<HorrorMob>> {
 
         private final Identifier texture;
         private final float scaleXZ;
