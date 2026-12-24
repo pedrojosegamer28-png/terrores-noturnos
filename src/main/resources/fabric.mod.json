@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "terroresnoturnos",
+  "version": "1.0.0",
+  "name": "Terrores Noturnos",
+  "description": "Seis criaturas de terror que cacam voce no escuro.",
+  "authors": ["Shirlei"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.shirlei.terrores.TerroresNoturnos"],
+    "client": ["com.shirlei.terrores.client.TerroresNoturnosClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

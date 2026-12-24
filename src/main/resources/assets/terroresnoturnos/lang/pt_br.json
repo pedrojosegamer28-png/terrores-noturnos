@@ -1,0 +1,15 @@
+{
+  "entity.terroresnoturnos.enaljack": "Enaljack",
+  "entity.terroresnoturnos.boca": "A Boca",
+  "entity.terroresnoturnos.vigia": "O Vigia",
+  "entity.terroresnoturnos.rastejador": "O Rastejador",
+  "entity.terroresnoturnos.enforcado": "O Enforcado",
+  "entity.terroresnoturnos.sussurador": "O Sussurador",
+  "item.terroresnoturnos.livro_enaljack": "Livro do Enaljack (0/7)",
+  "item.terroresnoturnos.enaljack_spawn_egg": "Ovo de Enaljack",
+  "item.terroresnoturnos.boca_spawn_egg": "Ovo de A Boca",
+  "item.terroresnoturnos.vigia_spawn_egg": "Ovo de O Vigia",
+  "item.terroresnoturnos.rastejador_spawn_egg": "Ovo de O Rastejador",
+  "item.terroresnoturnos.enforcado_spawn_egg": "Ovo de O Enforcado",
+  "item.terroresnoturnos.sussurador_spawn_egg": "Ovo de O Sussurador"
+}

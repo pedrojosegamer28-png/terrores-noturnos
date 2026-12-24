@@ -1,0 +1,15 @@
+{
+  "entity.terroresnoturnos.enaljack": "Enaljack",
+  "entity.terroresnoturnos.boca": "The Mouth",
+  "entity.terroresnoturnos.vigia": "The Watcher",
+  "entity.terroresnoturnos.rastejador": "The Crawler",
+  "entity.terroresnoturnos.enforcado": "The Hanged",
+  "entity.terroresnoturnos.sussurador": "The Whisperer",
+  "item.terroresnoturnos.livro_enaljack": "Enaljack Book (0/7)",
+  "item.terroresnoturnos.enaljack_spawn_egg": "Enaljack Spawn Egg",
+  "item.terroresnoturnos.boca_spawn_egg": "The Mouth Spawn Egg",
+  "item.terroresnoturnos.vigia_spawn_egg": "The Watcher Spawn Egg",
+  "item.terroresnoturnos.rastejador_spawn_egg": "The Crawler Spawn Egg",
+  "item.terroresnoturnos.enforcado_spawn_egg": "The Hanged Spawn Egg",
+  "item.terroresnoturnos.sussurador_spawn_egg": "The Whisperer Spawn Egg"
+}
